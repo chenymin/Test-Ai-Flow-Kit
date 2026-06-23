@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-06-22-todo-list-react-native-loop",
+  "feature": "todo-list-react-native",
+  "goal": "Implement React Native todo list through AI Delivery gates",
+  "status": "ready",
+  "iteration": 1,
+  "maxIterations": 5,
+  "currentStage": "编码实现",
+  "lastAction": "audit",
+  "nextAction": "run-verify",
+  "resolutionPolicy": {
+    "allowDocumentDrafting": true,
+    "allowCodeMutation": false,
+    "allowStageAdvance": true,
+    "allowShip": false
+  },
+  "resolutionAttempts": [],
+  "sameNextActionCount": 0,
+  "sameFindingFingerprintCount": 0,
+  "lastProgressFingerprint": null,
+  "progressFingerprint": "编码实现|run-verify||0|编码实现|",
+  "stopReason": null,
+  "findings": [],
+  "artifacts": [],
+  "history": [
+    {
+      "iteration": 1,
+      "status": "ready",
+      "nextAction": "run-verify",
+      "stopReason": null,
+      "progressFingerprint": "编码实现|run-verify||0|编码实现|",
+      "artifactCount": 0,
+      "resolutionAttemptCount": 0,
+      "updatedAt": "2026-06-22"
+    }
+  ],
+  "externalEvidence": null,
+  "workspace": {
+    "enabled": false,
+    "path": null,
+    "branch": null,
+    "created": false,
+    "reused": false,
+    "cleanup": "not-required"
+  },
+  "updatedAt": "2026-06-22",
+  "gateStage": "任务拆分",
+  "targetStage": "编码实现"
+}

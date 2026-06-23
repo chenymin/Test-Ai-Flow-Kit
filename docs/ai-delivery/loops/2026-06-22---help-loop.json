@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "runId": "2026-06-22---help-loop",
+  "feature": "--help",
+  "goal": "Drive --help through AI Delivery gates.",
+  "status": "blocked",
+  "iteration": 1,
+  "maxIterations": 5,
+  "currentStage": null,
+  "lastAction": "manifest-check",
+  "nextAction": "create-feature",
+  "resolutionPolicy": {
+    "allowDocumentDrafting": true,
+    "allowCodeMutation": false,
+    "allowStageAdvance": true,
+    "allowShip": false
+  },
+  "resolutionAttempts": [
+    {
+      "iteration": 1,
+      "problemFingerprint": "feature-not-registered:help",
+      "action": "create-feature",
+      "result": "blocked",
+      "reason": "feature-not-registered"
+    }
+  ],
+  "sameNextActionCount": 0,
+  "sameFindingFingerprintCount": 0,
+  "lastProgressFingerprint": null,
+  "progressFingerprint": "|create-feature|manifest:Feature help is not registered. Run ai:new before continuing the loop.|0||",
+  "stopReason": "feature-not-registered",
+  "findings": [
+    {
+      "source": "manifest",
+      "message": "Feature help is not registered. Run ai:new before continuing the loop."
+    }
+  ],
+  "artifacts": [],
+  "history": [
+    {
+      "iteration": 1,
+      "status": "blocked",
+      "nextAction": "create-feature",
+      "stopReason": "feature-not-registered",
+      "progressFingerprint": "|create-feature|manifest:Feature help is not registered. Run ai:new before continuing the loop.|0||",
+      "artifactCount": 0,
+      "resolutionAttemptCount": 1,
+      "updatedAt": "2026-06-22"
+    }
+  ],
+  "externalEvidence": null,
+  "workspace": {
+    "enabled": false,
+    "path": null,
+    "branch": null,
+    "created": false,
+    "reused": false,
+    "cleanup": "not-required"
+  },
+  "updatedAt": "2026-06-22",
+  "gateStage": "需求澄清",
+  "targetStage": "需求澄清"
+}

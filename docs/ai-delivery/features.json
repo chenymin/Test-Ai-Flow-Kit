@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "features": {
+    "onboarding-demo": {
+      "slug": "onboarding-demo",
+      "title": "验证 AI Delivery 全流程",
+      "createdAt": "2026-06-22",
+      "currentStage": "需求澄清",
+      "paths": {
+        "requirement": "docs/requirements/2026-06-22-onboarding-demo.md",
+        "design": "docs/plans/2026-06-22-onboarding-demo-design.md",
+        "implementation": "docs/plans/2026-06-22-onboarding-demo-implementation.md",
+        "review": "docs/plans/2026-06-22-onboarding-demo-review.md",
+        "quality": "docs/plans/2026-06-22-onboarding-demo-quality-review.md",
+        "release": "docs/plans/2026-06-22-onboarding-demo-release.md"
+      },
+      "config": {
+        "language": "zh-CN",
+        "manifestPath": "docs/ai-delivery/features.json",
+        "riskProfilesPath": "docs/ai-delivery/risk-profiles.json",
+        "agentProfilesPath": "docs/ai-delivery/agent-profiles.json",
+        "executorProfilesPath": "docs/ai-delivery/executors.json",
+        "requirementsDir": "docs/requirements",
+        "plansDir": "docs/plans",
+        "templateDir": "docs/templates",
+        "promptDir": "docs/prompts",
+        "workflowPath": "docs/workflows/ai-delivery-workflow.md",
+        "prTemplatePath": ".github/pull_request_template.md",
+        "riskPacks": [],
+        "teamPreset": {
+          "defaultBranch": "",
+          "requiredGates": [],
+          "riskPacks": [],
+          "externalProviders": []
+        }
+      }
+    },
+    "todo-list": {
+      "slug": "todo-list",
+      "title": "TODO-LIST",
+      "createdAt": "2026-06-22",
+      "currentStage": "上线",
+      "paths": {
+        "requirement": "docs/requirements/2026-06-22-todo-list.md",
+        "design": "docs/plans/2026-06-22-todo-list-design.md",
+        "implementation": "docs/plans/2026-06-22-todo-list-implementation.md",
+        "review": "docs/plans/2026-06-22-todo-list-review.md",
+        "quality": "docs/plans/2026-06-22-todo-list-quality-review.md",
+        "release": "docs/plans/2026-06-22-todo-list-release.md"
+      },
+      "config": {
+        "language": "zh-CN",
+        "manifestPath": "docs/ai-delivery/features.json",
+        "riskProfilesPath": "docs/ai-delivery/risk-profiles.json",
+        "agentProfilesPath": "docs/ai-delivery/agent-profiles.json",
+        "executorProfilesPath": "docs/ai-delivery/executors.json",
+        "requirementsDir": "docs/requirements",
+        "plansDir": "docs/plans",
+        "templateDir": "docs/templates",
+        "promptDir": "docs/prompts",
+        "workflowPath": "docs/workflows/ai-delivery-workflow.md",
+        "prTemplatePath": ".github/pull_request_template.md",
+        "riskPacks": [],
+        "teamPreset": {
+          "defaultBranch": "",
+          "requiredGates": [],
+          "riskPacks": [],
+          "externalProviders": []
+        }
+      }
+    },
+    "todo-list-react-native": {
+      "slug": "todo-list-react-native",
+      "title": "React Native 待办清单",
+      "createdAt": "2026-06-22",
+      "currentStage": "Review",
+      "paths": {
+        "requirement": "docs/requirements/2026-06-22-todo-list-react-native.md",
+        "design": "docs/plans/2026-06-22-todo-list-react-native-design.md",
+        "implementation": "docs/plans/2026-06-22-todo-list-react-native-implementation.md",
+        "review": "docs/plans/2026-06-22-todo-list-react-native-review.md",
+        "quality": "docs/plans/2026-06-22-todo-list-react-native-quality-review.md",
+        "release": "docs/plans/2026-06-22-todo-list-react-native-release.md"
+      },
+      "config": {
+        "language": "zh-CN",
+        "manifestPath": "docs/ai-delivery/features.json",
+        "riskProfilesPath": "docs/ai-delivery/risk-profiles.json",
+        "agentProfilesPath": "docs/ai-delivery/agent-profiles.json",
+        "executorProfilesPath": "docs/ai-delivery/executors.json",
+        "requirementsDir": "docs/requirements",
+        "plansDir": "docs/plans",
+        "templateDir": "docs/templates",
+        "promptDir": "docs/prompts",
+        "workflowPath": "docs/workflows/ai-delivery-workflow.md",
+        "prTemplatePath": ".github/pull_request_template.md",
+        "riskPacks": [],
+        "teamPreset": {
+          "defaultBranch": "",
+          "requiredGates": [],
+          "riskPacks": [],
+          "externalProviders": []
+        }
+      }
+    }
+  }
+}

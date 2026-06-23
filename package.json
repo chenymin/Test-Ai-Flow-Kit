@@ -1,0 +1,40 @@
+{
+  "name": "test-ai-flow-kit",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo start --ios",
+    "android": "expo start --android",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/run-tests.mjs",
+    "verify:todo-list": "node scripts/verify-todo-list.mjs",
+    "verify:todo-list-react-native": "node scripts/verify-todo-list-react-native.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenymin/Test-Ai-Flow-Kit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chenymin/Test-Ai-Flow-Kit/issues"
+  },
+  "homepage": "https://github.com/chenymin/Test-Ai-Flow-Kit#readme",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "expo": "^54.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "devDependencies": {
+    "@artstar/ai-delivery-kit": "file:../ai-agent/artstar-ai-delivery-kit-0.1.0.tgz",
+    "@types/react": "~19.1.10",
+    "babel-preset-expo": "54.0.11",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}
